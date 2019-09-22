@@ -26,4 +26,4 @@ Switch(config)#interface Vlan1
 Switch(config-if)#ip address 192.168.1.2 255.255.255.0
 Switch(config-if)#ip default-gateway 192.168.1.1
 
-
+"no shut down is a command use to keep a device from shutting down and keeping config settings
