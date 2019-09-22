@@ -5,7 +5,7 @@ router(config-if)# - is the interface config mode
 to allow console access:
 ex:
 Switch(config)#line con 0
-Switch(config-line)#password ciscoconsole
+Switch(config-line)#password XXXXX
 Switch(config-line)#logging synchronous
 Switch(config-line)#login
 Switch(config-line)#history size 15
@@ -15,10 +15,19 @@ to allow telnet access:
 ex:
 Switch(config)#line vty 0 15
 Switch(config-line)#exec-timeout 8 20
-Switch(config-line)#password set-a-password
+Switch(config-line)#password XXXXX
 Switch(config-line)#logging synchronous
 Switch(config-line)#login
 Switch(config-line)#history size 15
+
+to set host name:
+switch(config)# hostname XXXXX
+
+to set a password: 
+switch(config)# enable secret XXXXX
+
+to set password encryption:
+switch(config)# service password encryption
 
 To set a switch with a ip address:
 ex:
