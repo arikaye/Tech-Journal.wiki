@@ -1,4 +1,4 @@
-# Ari's tech journal
+# Ari's tech journal (R & S)
 
 ## Labs
 * [[R & S lab 2.1]]
