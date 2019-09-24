@@ -11,3 +11,7 @@
 # Network Deign
 
 ## Labs
+* [[ND lab 2.1]]
+* [[ND lab 3.1]]
+* [[ND lab 5.1]]
+* [[ND lab 5.2]]
