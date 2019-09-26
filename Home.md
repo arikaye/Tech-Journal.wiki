@@ -1,4 +1,5 @@
 # Ari's tech journal 
+note to self: find a way to fix formatting
 # Routing & Switching
 
 ## Labs
