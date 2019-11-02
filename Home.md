@@ -9,7 +9,10 @@ note to self: find a way to fix formatting
 * [[R & S lab 4.1]]
 * [[R & S lab 4.2]]
 * [[R & S lab 5.1]]
-* [[R & S lab 8-1]]
+* [[R & S lab 6.1]]
+* [[R & S lab 7.2]]
+* [[R & S lab 8.1]]
+* [[R & S lab 10.1]]
 
 # Network Deign
 
