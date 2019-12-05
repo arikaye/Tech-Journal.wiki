@@ -13,6 +13,9 @@ note to self: find a way to fix formatting
 * [[R & S lab 7.2]]
 * [[R & S lab 8.1]]
 * [[R & S lab 10.1]]
+* [[R & S lab 11.1]]
+* [[R & S lab 13.2]]
+* [[R & S lab 14.1]]
 
 # Network Deign
 
@@ -24,3 +27,4 @@ note to self: find a way to fix formatting
 * [[ND lab OSPF]]
 * [[ND lab 8.1]]
 * [[ND lab ACL]]
+* [[ND lab 14.1 IPv6]]
