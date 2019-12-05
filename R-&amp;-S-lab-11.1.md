@@ -3,7 +3,7 @@ Multilayer Switching
 to set up a switch virtual interface
 
 
--switch(config)# ip routing
+- switch(config)# ip routing
 
 
 - switch(config)# interface (vlan #)
